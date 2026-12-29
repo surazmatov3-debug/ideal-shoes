@@ -1,0 +1,9 @@
+{
+  "name": "ideal-shoes",
+  "version": "1.0.0",
+  "description": "IDEAL SHOES Telegram Shop",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
